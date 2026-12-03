@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "same-share-different-claim",
+    "title": "The Same Stock, a Different Claim",
+    "deck": "A token's reference asset does not determine the legal relationship held by its owner.",
+    "category": "Investor rights",
+    "date": "2026-12-03"
+  },
+  {
+    "slug": "atomicity-and-settlement",
+    "title": "An Atomic Transaction Is Not the Whole of Settlement",
+    "deck": "The timing of a computer operation and the legal discharge of an obligation describe different things.",
+    "category": "Settlement",
+    "date": "2026-12-03"
+  },
+  {
+    "slug": "collateral-and-the-institutional-clock",
+    "title": "Collateral and the Institutional Clock",
+    "deck": "Round-the-clock quotation does not mean that every institution supporting an asset operates continuously.",
+    "category": "Market structure",
+    "date": "2026-12-03"
+  },
+  {
+    "slug": "money-on-a-ledger",
+    "title": "Money on a Ledger: Three Different Claims",
+    "deck": "Stablecoins, tokenised deposits and central bank money are not interchangeable merely because they use similar technology.",
+    "category": "Money and payments",
+    "date": "2026-12-03"
+  }
+]
