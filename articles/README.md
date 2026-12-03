@@ -1,0 +1,2 @@
+# Editorial archive
+Markdown articles use title, deck, category and ISO date front matter. Run `node scripts/build-journal.mjs` from repository root to generate static pages, content.json and the searchable archive. The build copies articles to docs/articles and public/articles for static Pages and Vite. The React homepage is preserved. Sources are ordinary HTTPS links under a Sources heading. Commit generated files when using branch-based Pages.
